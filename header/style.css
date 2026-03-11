@@ -6,4 +6,11 @@ padding: 50px;
 font-size: 40px;
 justify-content:space-around;
 
+
+}
+.container{
+     padding: 10px;
+     box-shadow: 0 10px 25px rgba(15, 23, 42, 0.08);
+     text-align: center;
+
 }
